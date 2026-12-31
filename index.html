@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MO Digital | Página de Links e Instagram para Negócios Locais</title>
+<meta name="description" content="Crio a página de links do seu negócio e cuido do seu Instagram. Prévia grátis, entrega em até 48h, encomenda direto no seu WhatsApp.">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{--fundo:#0c0d10;--card:#15171c;--linha:#2a2d35;--texto:#f4f5f7;--suave:#a7abb6;--prata:#d7dae0}
+  body{font-family:Arial,Helvetica,sans-serif;background:var(--fundo);color:var(--texto)}
+  .pagina{max-width:560px;margin:0 auto;padding:0 20px 40px}
+  header{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--linha)}
+  .logo{font-family:Georgia,serif;font-size:30px;letter-spacing:1px}
+  .logo span{color:var(--suave)}
+  .btn-topo{color:var(--texto);text-decoration:none;border:1px solid var(--linha);border-radius:999px;padding:9px 16px;font-size:14px;font-weight:700}
+  .rotulo{margin-top:34px;font-size:12px;letter-spacing:3px;color:var(--suave);text-transform:uppercase}
+  h1{font-family:'Arial Narrow',Arial,sans-serif;font-size:clamp(52px,15vw,84px);line-height:.98;font-weight:900;letter-spacing:-1px;text-transform:uppercase;margin-top:12px}
+  h1 .prata{background:linear-gradient(180deg,#fff,#9ba1ad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{margin-top:18px;font-size:17px;line-height:1.55;color:var(--suave)}
+  .cta{display:block;text-align:center;text-decoration:none;margin-top:24px;background:linear-gradient(180deg,#ffffff,#c9ced8);color:#0c0d10;font-weight:800;font-size:17px;padding:18px;border-radius:999px}
+  .micro{margin-top:12px;text-align:center;font-size:13px;color:var(--suave)}
+  .numeros{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0;margin-top:28px;background:var(--card);border:1px solid var(--linha);border-radius:20px;padding:20px 6px;text-align:center}
+  .numeros div+div{border-left:1px solid var(--linha)}
+  .numeros b{font-size:26px;display:block}
+  .numeros span{font-size:12.5px;color:var(--suave)}
+  h2{font-family:'Arial Narrow',Arial,sans-serif;font-size:38px;font-weight:900;text-transform:uppercase;letter-spacing:.5px;margin:44px 0 6px}
+  .secao-sub{color:var(--suave);font-size:15px;line-height:1.5}
+  .trabalhos{display:flex;gap:14px;margin-top:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;-webkit-overflow-scrolling:touch;scrollbar-width:none}.trabalhos::-webkit-scrollbar{display:none}
+  .trabalho{flex:0 0 72%;scroll-snap-align:start;background:var(--card);border:1px solid var(--linha);border-radius:20px;overflow:hidden;text-decoration:none;color:var(--texto)}
+  .trabalho img{width:100%;height:420px;object-fit:cover;object-position:top;display:block}
+  .trabalho .info{padding:14px}
+  .trabalho b{font-size:16px;display:block}
+  .trabalho span{font-size:13px;color:var(--suave)}
+  .plano{background:var(--card);border:1px solid var(--linha);border-radius:22px;padding:22px;margin-top:16px;position:relative}
+  .plano.destaque{border-color:#e8ebf0;box-shadow:0 0 0 1px #e8ebf0}
+  .selo{position:absolute;top:-13px;left:20px;background:linear-gradient(180deg,#fff,#c9ced8);color:#0c0d10;font-size:11.5px;font-weight:800;letter-spacing:1px;padding:6px 12px;border-radius:999px}
+  .plano-topo{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+  .plano h3{font-size:21px}
+  .preco{font-size:30px;font-weight:900;white-space:nowrap}
+  .preco small{font-size:13px;color:var(--suave);font-weight:400}
+  .dia{margin-top:4px;font-size:14px;color:var(--prata);font-weight:700}
+  .plano ul{list-style:none;margin-top:14px;border-top:1px solid var(--linha);padding-top:14px;display:flex;flex-direction:column;gap:9px}
+  .plano li{font-size:15px;color:var(--suave);padding-left:26px;position:relative;line-height:1.45}
+  .plano li::before{content:"✓";position:absolute;left:0;color:var(--texto);border:1px solid var(--linha);width:17px;height:17px;border-radius:50%;font-size:11px;display:flex;align-items:center;justify-content:center}
+  .nota{margin-top:18px;text-align:center;font-size:14.5px;color:var(--suave);line-height:1.55}
+  .nota b{color:var(--texto)}
+  .passos{margin-top:20px;display:flex;flex-direction:column;gap:14px}
+  .passo{display:flex;gap:16px;background:var(--card);border:1px solid var(--linha);border-radius:20px;padding:18px;align-items:flex-start}
+  .passo .num{flex:0 0 42px;width:42px;height:42px;border-radius:50%;border:1px solid var(--prata);display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:19px}
+  .passo b{display:block;font-size:16.5px;margin-bottom:4px}
+  .passo p{font-size:14.5px;color:var(--suave);line-height:1.5}
+  footer{margin-top:44px;border-top:1px solid var(--linha);padding-top:22px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+  footer .quem{font-size:14px;color:var(--suave);line-height:1.5}
+  footer .quem b{color:var(--texto);font-size:15px}
+  @media(min-width:900px){
+    .pagina{max-width:1060px}
+    .trabalho{flex-basis:31%}
+    .planos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start}
+    .plano{margin-top:16px}
+  }
+</style>
+</head>
+<body>
+<main class="pagina">
+  <header>
+    <div class="logo">M<span>O</span></div>
+    <a class="btn-topo" href="https://wa.me/5575999111531?text=Oi%2C%20quero%20uma%20pr%C3%A9via%20gr%C3%A1tis%20da%20p%C3%A1gina%20de%20links%20do%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Pedir prévia ↗</a>
+  </header>
+
+  <p class="rotulo">Páginas de links e sites para negócios locais</p>
+  <h1>Seu negócio <span class="prata">profissional</span> no Instagram</h1>
+  <p class="sub">Crio a página de links do seu negócio: bonita, rápida e com encomenda direto no seu WhatsApp. E, se quiser, cuido do seu Instagram todo mês.</p>
+  <a class="cta" href="https://wa.me/5575999111531?text=Oi%2C%20quero%20uma%20pr%C3%A9via%20gr%C3%A1tis%20da%20p%C3%A1gina%20de%20links%20do%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Quero uma prévia grátis ↗</a>
+  <p class="micro">Sem compromisso · Você vê como fica antes de pagar</p>
+
+  <section class="numeros">
+    <div><b>48h</b><span>entrega</span></div>
+    <div><b>8</b><span>botões inclusos</span></div>
+    <div><b>R$ 149</b><span>vaga fundadora</span></div>
+  </section>
+
+  <h2>Modelos para o seu negócio</h2>
+  <p class="secao-sub">Arraste para o lado e veja os estilos. Os dois primeiros são trabalhos reais no ar, toque para abrir. O seu é feito com a cara da sua marca.</p>
+  <section class="trabalhos">
+    <a class="trabalho" href="https://drafabia.vercel.app" target="_blank" rel="noopener">
+      <img src="trabalho-dentista.jpg" alt="Página de links de dentista em azul esverdeado">
+      <div class="info"><b>Dentista</b><span>Página de links · Agendamento no WhatsApp</span></div>
+    </a>
+    <a class="trabalho" href="https://quedoceflavinha.vercel.app" target="_blank" rel="noopener">
+      <img src="trabalho-doces.jpg" alt="Página de links de doceteria com calda de chocolate">
+      <div class="info"><b>Doces artesanais</b><span>Página de links · Encomendas no WhatsApp</span></div>
+    </a>
+    <div class="trabalho"><img src="modelo-salao.jpg" alt="Modelo de página para salão de beleza"><div class="info"><b>Salão de beleza</b><span>Modelo · Agendamento</span></div></div>
+    <div class="trabalho"><img src="modelo-barbearia.jpg" alt="Modelo de página para barbearia"><div class="info"><b>Barbearia</b><span>Modelo · Agendamento</span></div></div>
+    <div class="trabalho"><img src="modelo-lanchonete.jpg" alt="Modelo de página para lanchonete"><div class="info"><b>Lanchonete</b><span>Modelo · Pedidos e delivery</span></div></div>
+    <div class="trabalho"><img src="modelo-academia.jpg" alt="Modelo de página para academia"><div class="info"><b>Academia</b><span>Modelo · Aula experimental</span></div></div>
+    <div class="trabalho"><img src="modelo-petshop.jpg" alt="Modelo de página para pet shop"><div class="info"><b>Pet shop</b><span>Modelo · Banho e tosa</span></div></div>
+    <div class="trabalho"><img src="modelo-pizzaria.jpg" alt="Modelo de página para pizzaria"><div class="info"><b>Pizzaria</b><span>Modelo · Pedidos e delivery</span></div></div>
+    <div class="trabalho"><img src="modelo-loja.jpg" alt="Modelo de página para loja de roupas"><div class="info"><b>Loja de roupas</b><span>Modelo · Catálogo</span></div></div>
+    <div class="trabalho"><img src="modelo-oficina.jpg" alt="Modelo de página para oficina mecânica"><div class="info"><b>Oficina</b><span>Modelo · Orçamento</span></div></div>
+  </section>
+
+  <h2>Serviços e preços</h2>
+  <p class="secao-sub">Página de links para começar. Instagram cuidado para continuar vendendo.</p>
+  <section class="planos">
+    <article class="plano destaque">
+      <span class="selo">3 VAGAS FUNDADORAS</span>
+      <div class="plano-topo"><h3>Página de links</h3><div class="preco">R$ 149 <small>único</small></div></div>
+      <ul>
+        <li>Até 8 botões, com WhatsApp em destaque</li>
+        <li>Design moderno com a cara do seu negócio</li>
+        <li>QR Code incluso para balcão e embalagem</li>
+        <li>Uma rodada de ajustes inclusa</li>
+        <li>Entrega em até 48h após o material</li>
+      </ul>
+    </article>
+    <article class="plano">
+      <div class="plano-topo"><h3>Instagram Essencial</h3><div class="preco">R$ 297 <small>/mês</small></div></div>
+      <p class="dia">Menos de R$ 10 por dia</p>
+      <ul>
+        <li>Posts para o seu negócio</li>
+        <li>Stories toda semana</li>
+        <li>Você manda as fotos, eu cuido do resto</li>
+        <li>Sem você precisar mexer com aplicativo</li>
+      </ul>
+    </article>
+    <article class="plano">
+      <div class="plano-topo"><h3>Instagram Completo</h3><div class="preco">R$ 497 <small>/mês</small></div></div>
+      <p class="dia">Menos de R$ 17 por dia</p>
+      <ul>
+        <li>Posts e carrosséis</li>
+        <li>Stories toda semana</li>
+        <li>Reels do seu negócio</li>
+        <li>Você manda as fotos, eu cuido do resto</li>
+        <li>Relatório mensal do que foi publicado</li>
+      </ul>
+    </article>
+  </section>
+  <p class="nota">Quem fecha a página de links ganha <b>R$ 100 de desconto</b> no primeiro mês da administração do Instagram.</p>
+
+  <h2>Como funciona</h2>
+  <section class="passos">
+    <div class="passo"><span class="num">1</span><div><b>Você pede a prévia grátis</b><p>Me chama no WhatsApp e manda o Instagram do seu negócio.</p></div></div>
+    <div class="passo"><span class="num">2</span><div><b>Eu monto e você aprova</b><p>Você vê a página pronta em imagem, pede os ajustes e só paga se gostar.</p></div></div>
+    <div class="passo"><span class="num">3</span><div><b>Página no ar em até 48h</b><p>Link pronto para a bio do Instagram e QR Code para o balcão.</p></div></div>
+  </section>
+
+  <a class="cta" href="https://wa.me/5575999111531?text=Oi%2C%20quero%20uma%20pr%C3%A9via%20gr%C3%A1tis%20da%20p%C3%A1gina%20de%20links%20do%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Pedir prévia grátis no WhatsApp ↗</a>
+
+  <footer>
+    <div class="quem"><b>MO Digital</b><br>Pé de Serra – BA · Atendemos negócios da região</div>
+    <a class="btn-topo" href="https://wa.me/5575999111531?text=Oi%2C%20quero%20uma%20pr%C3%A9via%20gr%C3%A1tis." target="_blank" rel="noopener">Pedir prévia ↗</a>
+  </footer>
+</main>
+</body>
+</html>
