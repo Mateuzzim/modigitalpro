@@ -99,18 +99,59 @@
   .cta{animation:pulso 2.6s ease-in-out infinite}
   .numeros b{color:#0b5cff}
   @media(prefers-reduced-motion:reduce){.trabalho,.cta,h1 .prata{animation:none!important}}
+
+  /* Modelo B fiel */
+  header{border-bottom:0;padding:14px 0 4px}
+  .logo{font-size:24px}.logo small{display:block;font-size:8px;letter-spacing:2px;color:var(--suave);font-weight:700}
+  .btn-topo{background:#fff;box-shadow:0 4px 16px rgba(11,92,255,.12);font-size:12px}
+  .rotulo{display:inline-block;margin:18px auto 0;background:#fff;border:1px solid var(--linha);border-radius:999px;padding:7px 14px;color:#0b5cff;font-weight:800;letter-spacing:1.5px;font-size:10.5px}
+  .hero-b{text-align:center}
+  h1{text-align:center;font-size:clamp(34px,10.5vw,52px)}
+  .sub{text-align:center;max-width:420px;margin-left:auto;margin-right:auto}
+  .beneficios{display:flex;justify-content:space-between;gap:8px;margin-top:18px;text-align:left}
+  .beneficios div{flex:1}
+  .beneficios b{font-size:12.5px;display:block}
+  .beneficios span{font-size:11px;color:var(--suave)}
+  .beneficios i{display:inline-flex;width:34px;height:34px;border-radius:50%;background:#e3eeff;color:#0b5cff;align-items:center;justify-content:center;font-style:normal;font-weight:900;margin-bottom:6px}
+  .celulares{display:flex;justify-content:center;align-items:flex-end;margin-top:22px;padding:0 2px}
+  .cel{width:31%;background:#071633;border-radius:26px;padding:5px;box-shadow:0 18px 36px rgba(7,22,51,.25);animation:flutua 5s ease-in-out infinite}
+  .cel img{width:100%;height:230px;object-fit:cover;object-position:top;border-radius:21px;display:block}
+  .cel.meio{width:36%;z-index:2;margin:0 -8px;animation-delay:.8s}
+  .cel.meio img{height:262px}
+  .cel.esq{transform:rotate(-5deg)}.cel.dir{transform:rotate(5deg);animation-delay:1.6s}
+  .precos-b{display:grid;grid-template-columns:1fr 1fr;background:#fff;border:1px solid var(--linha);border-radius:20px;padding:16px;margin-top:22px;text-align:center;box-shadow:0 10px 30px rgba(11,92,255,.10)}
+  .precos-b div+div{border-left:1px solid var(--linha)}
+  .precos-b b{font-size:14px;display:block}
+  .precos-b strong{font-size:30px;display:block;margin-top:4px}
+  .precos-b strong.azul{color:#0b5cff}
+  .precos-b span{font-size:12px;color:var(--suave)}
+  .numeros{display:none}
 </style>
 </head>
 <body>
 <main class="pagina">
   <header>
-    <div class="logo">M<span>O</span></div>
-    <a class="btn-topo" href="https://wa.me/5575999111531?text=Oi%2C%20quero%20uma%20pr%C3%A9via%20gr%C3%A1tis%20da%20p%C3%A1gina%20de%20links%20do%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Pedir prévia</a>
+    <div class="logo">M<span>O</span> Digital<small>LINKS · INSTAGRAM · NEGÓCIOS LOCAIS</small></div>
+    <a class="btn-topo" href="https://wa.me/5575999111531?text=Oi%2C%20quero%20uma%20pr%C3%A9via%20gr%C3%A1tis%20da%20p%C3%A1gina%20de%20links%20do%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Link na bio + Instagram</a>
   </header>
 
-  <p class="rotulo">Páginas de links e sites para negócios locais</p>
+  <div class="hero-b"><p class="rotulo">Páginas de links e gestão de Instagram</p>
   <h1>Seu negócio <span class="prata">profissional</span> no Instagram</h1>
-  <p class="sub">Crio a página de links do seu negócio: bonita, rápida e com encomenda direto no seu WhatsApp. E, se quiser, cuido do seu Instagram todo mês.</p>
+  <p class="sub">Criamos sua página de links e cuidamos do seu Instagram para atrair mais clientes e vender todos os dias.</p>
+  <div class="beneficios">
+    <div><i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></i><b>Página de links</b><span>Tudo em um só link</span></div>
+    <div><i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></i><b>Gestão de Instagram</b><span>Conteúdo e postagens</span></div>
+    <div><i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></i><b>Mais clientes</b><span>Direto no seu WhatsApp</span></div>
+  </div>
+  <div class="celulares">
+    <a class="cel esq" href="https://drafabia.vercel.app" target="_blank" rel="noopener"><img src="trabalho-dentista.jpg" alt="Página de dentista"></a>
+    <a class="cel meio" href="https://quedoceflavinha.vercel.app" target="_blank" rel="noopener"><img src="trabalho-doces.jpg" alt="Página de doces artesanais"></a>
+    <a class="cel dir" href="https://charmosa-fitness.vercel.app" target="_blank" rel="noopener"><img src="trabalho-fitness.jpg" alt="Página de moda fitness"></a>
+  </div>
+  <div class="precos-b">
+    <div><b>Página de links</b><strong>R$ 149</strong><span>pagamento único</span></div>
+    <div><b>Instagram</b><span>a partir de</span><strong class="azul">R$ 297<small style="font-size:14px;color:var(--texto)">/mês</small></strong></div>
+  </div></div>
   <a class="cta" href="https://wa.me/5575999111531?text=Oi%2C%20quero%20uma%20pr%C3%A9via%20gr%C3%A1tis%20da%20p%C3%A1gina%20de%20links%20do%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Quero uma prévia grátis</a>
   <p class="micro">Sem compromisso · Você vê como fica antes de pagar</p>
 
