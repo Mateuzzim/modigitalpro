@@ -84,6 +84,21 @@
   .plano.visivel li:nth-child(3){animation-delay:.16s}
   .plano.visivel li:nth-child(4){animation-delay:.24s}
   .plano.visivel li:nth-child(5){animation-delay:.32s}
+
+  /* Efeitos e movimento nos celulares */
+  @keyframes flutua{0%,100%{transform:translateY(0) rotate(-1.2deg)}50%{transform:translateY(-10px) rotate(1.2deg)}}
+  .trabalho{animation:flutua 5s ease-in-out infinite;will-change:transform}
+  .trabalho:nth-child(2){animation-delay:.7s}
+  .trabalho:nth-child(3){animation-delay:1.4s}
+  .trabalho:nth-child(4){animation-delay:2.1s}
+  .trabalho:nth-child(5){animation-delay:2.8s}
+  .trabalho:active{animation-play-state:paused;transform:scale(.97)}
+  @keyframes brilho{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+  h1 .prata{background-size:200% auto;animation:brilho 4s linear infinite}
+  @keyframes pulso{0%,100%{box-shadow:0 8px 24px rgba(11,92,255,.28)}50%{box-shadow:0 12px 36px rgba(11,92,255,.5)}}
+  .cta{animation:pulso 2.6s ease-in-out infinite}
+  .numeros b{color:#0b5cff}
+  @media(prefers-reduced-motion:reduce){.trabalho,.cta,h1 .prata{animation:none!important}}
 </style>
 </head>
 <body>
